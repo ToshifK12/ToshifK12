@@ -85,6 +85,10 @@ A role-based duty log that replaces paper logging for Minot State's Residence Li
 
 </details>
 
+## Open Source
+
+- **[commaai/connect #1015](https://github.com/commaai/connect/pull/1015)**: fixed plan cards getting cut off on short screens in comma prime checkout, closing [issue #760](https://github.com/commaai/connect/issues/760). *Open, awaiting merge.*
+
 ## Technical Skills
 
 | | |
