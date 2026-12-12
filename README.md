@@ -80,6 +80,7 @@ A role-based duty log that replaces paper logging for Minot State's Residence Li
 <summary><b>More projects</b></summary>
 <br>
 
+- **[Show in Profile](https://github.com/ToshifK12/Instagram-show-in-profile-feature-)** (`JavaScript`) · [live demo](https://toshifk12.github.io/Instagram-show-in-profile-feature-/): a Reels feature concept where one tap jumps from a reel to its spot in the creator's profile grid, so Part 2 is right next to it. Includes a write-up on loading a huge grid from the middle instead of the top
 - **[Missed Order Alerts](https://github.com/ToshifK12/missed-order-alerts)** (`Python` `Streamlit`): learns each customer's ordering rhythm from parsed order emails and flags restaurants that are overdue, as a daily call list for sales reps. Built as an add-on concept for an AI order-entry startup
 
 </details>
