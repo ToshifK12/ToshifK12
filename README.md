@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://toshifkhan.com">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/toshifkhan/">LinkedIn</a> ·
-  <a href="mailto:toshif.khan@ndus.edu">Email</a> ·
+  <a href="mailto:toshif.khan@ndus.edu">toshif.khan@ndus.edu</a> ·
   <a href="https://arxiv.org/abs/2609.10952">arXiv</a>
 </p>
 
