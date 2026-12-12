@@ -88,7 +88,7 @@ A role-based duty log that replaces paper logging for Minot State's Residence Li
 
 | | |
 |---|---|
-| **Languages** | Python · Java · Go · TypeScript · JavaScript · SQL · PHP |
+| **Languages** | Python · Java · Go · C++ · C# · TypeScript · JavaScript · SQL · PHP |
 | **Backend & Distributed** | FastAPI · Spring Boot · gRPC · REST APIs · Raft · Redis · Nginx · consistent hashing |
 | **Data** | PostgreSQL · pgvector · MySQL · Supabase · Pinecone · OpenSearch |
 | **Cloud & DevOps** | AWS Lambda · API Gateway · AWS SAM · Docker · GitHub Actions · Vercel · Git |
