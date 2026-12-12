@@ -66,14 +66,14 @@ A RAG assistant that answers questions over lecture transcripts with cited sourc
 - Private per-user uploads, isolated with Pinecone namespaces and covered by a test
 - Handled a credential leak: I revoked and rotated three API keys, purged the git history, and wrote up the incident in the README
 
-### Residence Life Duty Log · *grant-supported capstone, private repo*
+### Residence Life Duty Log · *grant-supported capstone* · [live app](https://hall-dashboard-one.vercel.app)
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
 
-Replaces paper duty logs and incident reports for Minot State's Residence Life department.
+A role-based duty log that replaces paper logging for Minot State's Residence Life department. Installable as a PWA on iOS and Android.
 
-- Postgres Row-Level Security enforces hall-level access in the database, not just in the UI
-- Passwordless magic-link/OTP login. Director, hall director, and staff roles. Admin dashboard for granting and revoking hall access
-- Hall directors build custom duty-log forms for their own halls
+- Postgres Row-Level Security enforces permissions in the database, not just the UI. Submitted entries are immutable because there are no update or delete policies, and the policies are covered by SQL permission tests
+- Passwordless magic-link sign-in. Directors grant and revoke hall access, hall directors build custom duty-log forms for their own hall, and staff submit shift entries with photo and video uploads
+- Searchable entry history, filterable by hall, date, and author
 - Tested with 9 staff stakeholders: RAs, hall directors, and the housing director
 
 <details>
@@ -81,7 +81,6 @@ Replaces paper duty logs and incident reports for Minot State's Residence Life d
 <br>
 
 - **[Missed Order Alerts](https://github.com/ToshifK12/missed-order-alerts)** (`Python` `Streamlit`): learns each customer's ordering rhythm from parsed order emails and flags restaurants that are overdue, as a daily call list for sales reps. Built as an add-on concept for an AI order-entry startup
-- **Job Discovery Bot** (`Python` `Telegram Bot API` `Firebase Firestore` `JSearch API`): a Telegram bot that surfaces new job postings automatically
 
 </details>
 
