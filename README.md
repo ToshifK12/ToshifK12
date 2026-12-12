@@ -118,19 +118,6 @@ Replaces paper duty logs and incident reports for Minot State's Residence Life d
 | **Research Assistant** | Global Sports Institute, Arizona State University | 1+ year |
 | **Residence Hall Director.** Led hall operations, which is where the Duty Log project started | Minot State University | 2025 – Present |
 
-## GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=ToshifK12&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b1626&title_color=5b9bff&icon_color=5b9bff&text_color=c9d4e3">
-    <img alt="GitHub stats for ToshifK12" height="165" src="https://github-readme-stats.shion.dev/api?username=ToshifK12&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=f5f8fc&title_color=1f5fd1&icon_color=1f5fd1&text_color=0b1626">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ToshifK12&hide_border=true&background=0b1626&ring=5b9bff&fire=5b9bff&currStreakNum=e8eef7&sideNums=e8eef7&currStreakLabel=5b9bff&sideLabels=9fb0c8&dates=9fb0c8&stroke=1e2d45">
-    <img alt="GitHub contribution streak for ToshifK12" height="165" src="https://streak-stats.demolab.com/?user=ToshifK12&hide_border=true&background=f5f8fc&ring=1f5fd1&fire=1f5fd1&currStreakNum=0b1626&sideNums=0b1626&currStreakLabel=1f5fd1&sideLabels=4a5b73&dates=4a5b73&stroke=d6dfeb">
-  </picture>
-</p>
-
 ---
 
 <p align="center">
